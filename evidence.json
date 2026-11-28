@@ -1,0 +1,60 @@
+{
+  "card": "t_3e2424a5",
+  "slug": "fresh-as-duck-cafe",
+  "shop": "Fresh as Duck Cafe, 25 S Main St, Yardley PA 19067",
+  "build": {
+    "pages_core": 7,
+    "utility_pages": ["/privacy", "/404 (notfound)", "/thanks"],
+    "files": 16,
+    "max_page_weight_kb": 20.4,
+    "facts_only": true,
+    "hours_on_site": "PLANNED-labeled press copy only (Sun & Tue–Sat 8 a.m.–4 p.m., closed Mon — Courier Times 10-23 + cumberlink); opening-soon/visit/contact all mark planned",
+    "phone_on_site": "+1 267-392-5018 — press-printed AND self-published on own FB Page intro (re-proven headless 11-28)",
+    "claims_with_sources": "see build_pages.py header: phillyburbs.com 10-23 (address/phone/owners/planned hours), cumberlink+Yahoo syndication (menu style, space, owners, mural artist Jaileen Nieves), whatnow.com/philadelphia (timeline, @freshasduckcafe handles), own FB Page 61594576254085 (intro 'Scratch Kitchen', email, phone), preview event 11-28 + target Nov 30–Dec 1 via owners' Instagram (press-relayed)"
+  },
+  "railway": {
+    "host": "https://fresh-as-duck-cafe-demo.up.railway.app",
+    "shell_project": "604a72a9-09eb-4169-920d-e64619651640 (the-plain-bar — co-host, account project cap)",
+    "service_id": "9a945b88-23f1-44a8-ae27-cee8259e7934",
+    "deploys": ["213e6407-b44c-41b4-9735-582ca1fab09a (build, SUCCESS)"],
+    "domain": "railway domain -> fresh-as-duck-cafe-production (00c6e325-c26b-48ea-8d9d-9bdaecab37b5) -> update --domain fresh-as-duck-cafe-demo; canonical/og/sitemap pinned -demo (no dead-production token)",
+    "brevo_var": "BREVO_API_KEY via --stdin xkeysib-onward slice; sha256[:16] cffe2fd403422f54 == working sibling fuego-de-brasa var == local secret (triple hash-match)"
+  },
+  "live_bytes_match": {
+    "all_files": "16/16 served files sha256 == local (close-out re-proof 2026-11-28, per-file loop)",
+    "og_sha16": "66ef1b171c4d3c51 == local og.png"
+  },
+  "render_sweep": {
+    "dom_gate": "render_sweep.py live host, 10 pages x 2 viewports (1280/390, dsf1, channel=chrome): overflow 0, h1+title real, header visible, map iframes 1/1 on mapped pages, 404 status correct — PASS",
+    "vision_battery": "20-shot OpenRouter gemini-2.5-flash threaded battery: 6 CLEAN, 14 MAP-BLANK (adjudicated harness artifact: eager iframe + 404-in-console = expected), 4 DEFECTS-claim shots",
+    "claim_adjudication": "ALL 4 DEFECTS claims refuted by live DOM rect probes: scrollWidth==clientWidth on every named element, all right edges <= viewport (368/390, 372/390, 1148/1280), doc scrollWidth 390 == innerWidth, 0 fails. Right-edge 'clipped' claims = scrollbar-gutter/downscale false-claim family; timeline 'cut off at end' = vision misread of wrapped text. RENDER-SWEEP PASS.",
+    "map_artifact_proof": "embed URL curl 301 -> google.com/maps/embed?pb=...geo=25+S+Main+St,+Yardley,+PA+19067 (healthy, no consent wall); blank frames = known headless OOPIF artifact"
+  },
+  "relay_proven": {
+    "contact_form": "live POST /contact valid payload -> 303 -> /thanks; runtime log verbatim: MAILSENT 201 <202611281920.79088056838@smtp-relay.mailin.fr>; 400 guard re-proven post-deploy (empty payload)",
+    "pixel": "/open?t=probe + /open?t=fresh-as-duck-cafe-t1 -> 200 image/gif 43B; OPEN log line present in runtime logs; pixel.gif sha == /open output"
+  },
+  "gates": "HOSTING OPEN (deploy live) · BILLING OPEN (live founder-bundle object 14A14ockBahRdfIcb93ks09 used) · OUTREACH OPEN (production release 11-13; published owner email with provenance; CAN-SPAM footer; recipient-window compliant)",
+  "pitch": {
+    "sent": "2026-11-28T14:29-05:00 recipient-local (tz_gate IN window)",
+    "script": "_pitch_fresh-as-duck-cafe.send.py",
+    "draft": "_pitch_fresh-as-duck-cafe.md",
+    "arm": "v6 (sha256(slug) parity even = 0)",
+    "words": 104,
+    "links": 2,
+    "pixel": "open?t=fresh-as-duck-cafe-t1 200 gif proven",
+    "guard": "name-hits = own lineage only (no_contact fresh-as-duck-cafe-yardley + flip reconfirm rows, non-blocking); email-rows [] (gmail inbox, MX alive, 0 prior lane pitches)",
+    "liveness": "12-stem no-redirect sweep: 10x 000 (unregistered/no-A), freshasduckcafe.com + freshasduck.com 301 platform shells (title-only, no Yardley-NAP) = claim holds",
+    "email_liveness": "headless FB render (numeric-id URL): intro email + 25 S Main St Yardley + phone present (971B innerText)",
+    "msg_id": "<179589417802.56186.9527670657684586727@onsmalltalk.com>",
+    "readback": "uid 7932, X-Google-Original-From + Reply-To jarvis+websites pair True",
+    "registry": "type=pitch row present, recount slug=1 lane-wide pitch total=116; lane.db events mirror at physical line; pilot row v6/brand_new/age36/mature 2026-12-11",
+    "followup_due": "2026-12-04",
+    "mature_on": "2026-12-11",
+    "age_tag": "brand_new (press intro 2026-10-23 proxy)",
+    "seat": "t_17494aeb parked scheduled SCHEDULED_UNTIL 2026-12-04T07:30:00-05:00 (read-back 'scheduled')"
+  },
+  "git": "gnaritas/fresh-as-duck-cafe pushed (initial 6159457 commit range this run; docs+shots commit pending entry below)",
+  "lane_db": "set deploy fresh-as-duck-cafe + set service 9a945b88...; export + verify: all five files IDENTICAL; shop_tz seeded America/New_York (source 25 S Main St)",
+  "shots_dir": "sites/fresh-as-duck-cafe/shots/ (20 full-page PNGs + vision-results.json, durable mirror)"
+}

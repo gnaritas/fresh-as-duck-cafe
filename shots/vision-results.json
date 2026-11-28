@@ -1,0 +1,22 @@
+{
+ "contact_desktop.png": "VERDICT: MAP-BLANK",
+ "contact_mobile.png": "VERDICT: MAP-BLANK",
+ "index_desktop.png": "VERDICT: MAP-BLANK",
+ "index_mobile.png": "VERDICT: MAP-BLANK",
+ "menu_desktop.png": "VERDICT: CLEAN",
+ "menu_mobile.png": "VERDICT: MAP-BLANK",
+ "notfound_desktop.png": "VERDICT: CLEAN",
+ "notfound_mobile.png": "VERDICT: DEFECTS\n- Header: \"CONTACT\" button text is clipped on the right.\n- 404 Section: \"This page floated off the wave\" text is clipped on the right.\n- 404 Section: \"Contact\" button text is clipped on the right.",
+ "opening-soon_desktop.png": "VERDICT: DEFECTS\n- Timeline section: The text for the \"November 12, 2026\" entry is clipped/cut off at the end.\n- Timeline section: The text for the \"November 18, 2026\" entry is clipped/cut off at the end.\n- Timeline section: The text for the \"November 28, 2026\" entry is clipped/cut off at the end.",
+ "opening-soon_mobile.png": "VERDICT: DEFECTS\n* Opening Soon section: \"The Bucks County Courier Times\" text is clipped on the right.\n* Opening Soon section: \"Targeted opening window per the owners' press interviews. Exact-day news goes to\" text is clipped on the right.\n* Footer: \"25 S Main St, Yardley, PA 19067\" text is clipped on the right.",
+ "privacy_desktop.png": "VERDICT: DEFECTS\n* Hero section: \"information\" text is clipped/cut off.",
+ "privacy_mobile.png": "VERDICT: CLEAN",
+ "scratch-breakfast-lunch-yardley_desktop.png": "VERDICT: CLEAN",
+ "scratch-breakfast-lunch-yardley_mobile.png": "VERDICT: CLEAN",
+ "specialty-coffee-grab-and-go-yardley_desktop.png": "VERDICT: DEFECTS\n* Hero Section: \"Coffee poured, lunch packed\" text is clipped on the right.\n* Main Content: \"Why grab-and-go here is different\" text is clipped on the right.\n* Main Content: The paragraph below \"Why grab-and-go here is different\" is clipped on the right.",
+ "specialty-coffee-grab-and-go-yardley_mobile.png": "VERDICT: MAP-BLANK",
+ "story_desktop.png": "VERDICT: CLEAN",
+ "story_mobile.png": "VERDICT: CLEAN",
+ "thanks_desktop.png": "VERDICT: CLEAN",
+ "thanks_mobile.png": "VERDICT: CLEAN"
+}
