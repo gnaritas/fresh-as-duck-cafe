@@ -9,4 +9,4 @@
 2026-11-28T14:2xZ [pitch] tz IN (EST 14:2x, 07:00-17:00 window); guard: name-hits own lineage only, email-rows []; v6 arm (coin even); word assert: first draft 118>110 ABORT pre-send (nothing sent), trimmed 104 PASS; registry+MX+liveness+email-liveness+demo+pixel asserts ALL green.
 2026-11-28T14:29Z [pitch-sent] msg_id <179589417802.56186.9527670657684586727@onsmalltalk.com; IMAP read-back uid 7932 (msg-id + jarvis+websites header pair); registry type=pitch row appended (lane-wide pitch total 116, recount slug=1); lane.db events mirror at physical line + pilot row (v6, brand_new, age 36, mature 2026-12-11); tz seed idempotent re-run OK.
 2026-11-28T12:3xZ [seat] t_17494aeb created (idempotency followup-seat-fresh-as-duck-cafe-t2) + parked SCHEDULED_UNTIL=2026-12-04T07:30:00-05:00, read-back status='scheduled'.
-2026-11-28T12:4xZ [closeout] DEPLOY/PAYMENT/PITCH/evidence docs written to durable mirror; repo commit+push (docs+shots); state card PITCHED line appended.
+2026-11-28T12:4xZ [closeout] DEPLOY/PAYMENT/PITCH/evidence docs written to durable mirror; repo commit+push e0631c5 (docs+shots+evidence); state card PITCHED line appended.

@@ -54,7 +54,7 @@
     "age_tag": "brand_new (press intro 2026-10-23 proxy)",
     "seat": "t_17494aeb parked scheduled SCHEDULED_UNTIL 2026-12-04T07:30:00-05:00 (read-back 'scheduled')"
   },
-  "git": "gnaritas/fresh-as-duck-cafe pushed (initial 6159457 commit range this run; docs+shots commit pending entry below)",
+  "git": "gnaritas/fresh-as-duck-cafe pushed: initial build commit + close-out commit e0631c5 (docs+shots+evidence), main",
   "lane_db": "set deploy fresh-as-duck-cafe + set service 9a945b88...; export + verify: all five files IDENTICAL; shop_tz seeded America/New_York (source 25 S Main St)",
   "shots_dir": "sites/fresh-as-duck-cafe/shots/ (20 full-page PNGs + vision-results.json, durable mirror)"
 }
