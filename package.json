@@ -1,0 +1,9 @@
+{
+  "name": "fresh-as-duck-cafe-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Fresh as Duck Cafe — Yardley PA — scratch-made breakfast & lunch (template v2)",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
